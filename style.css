@@ -1,0 +1,21 @@
+/* styles.css */
+
+/* Set the font for the entire document background color */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #c51c1c; /* a light gray background */
+}
+
+/* Style level 1 headings */
+h1 {
+    color: rgb(0, 139, 14); /* text color */
+    font-size: 2.5rem; /* text size */
+    text-align: center; /* center the text */
+}
+
+/* Style paragraphs */
+p {
+    color: #333; /* dark gray text color */
+    padding: 20px; /* space around the text */
+    border: 1px solid #ccc; /* a light gray border */
+}
